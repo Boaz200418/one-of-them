@@ -52,7 +52,7 @@ for(const file of htmlFiles){
 ok(htmlFiles.length===publishedPages.length+1,'one 404 document should be excluded from sitemap');
 const home=fs.readFileSync('dist/index.html','utf8');
 ok(home.includes('<title>Property &amp; Project Services in Cape Town | ONE OF THEM GROUP</title>'),'homepage title follows brief');
-ok(home.includes('ONE OF THEM GROUP provides labour supply, cleaning, property maintenance, garden services and subcontracting support across Cape Town and the Western Cape.'),'homepage description follows brief');
+ok(home.includes('ONE OF THEM GROUP includes Redemption Cleaners for residential and commercial cleaning in Cape Town, alongside its property and project service brands.'),'homepage description follows brief');
 const sitemap=fs.readFileSync('dist/sitemap.xml','utf8');
 ok(sitemap.startsWith('<?xml version="1.0" encoding="UTF-8"?>'),'sitemap has XML declaration');
 ok(!/example\.co\.za|example\.com/.test(sitemap),'sitemap has no placeholder domains');
